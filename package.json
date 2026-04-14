@@ -1,0 +1,15 @@
+{
+  "name": "freshcart",
+  "version": "1.0.0",
+  "description": "FreshCart — Premium Grocery Shopping App",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "node server/server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.0",
+    "uuid": "^9.0.0"
+  }
+}
